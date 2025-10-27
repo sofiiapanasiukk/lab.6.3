@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\Student\\lab.6.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7C523D5-4299-746B-9C2A-B7913764C4F9}|UnitTest6.3\\UnitTest6.3.vcxproj|C:\\Users\\PC\\Desktop\\Student\\lab.6.3\\UnitTest6.3\\UnitTest6.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A7C523D5-4299-746B-9C2A-B7913764C4F9}|UnitTest6.3\\UnitTest6.3.vcxproj|solutionrelative:UnitTest6.3\\UnitTest6.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F35E14D-A890-47BC-9122-552835D99F95}|lab.6.3\\lab.6.3.vcxproj|C:\\Users\\PC\\Desktop\\Student\\lab.6.3\\lab.6.3\\lab.6.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6F35E14D-A890-47BC-9122-552835D99F95}|lab.6.3\\lab.6.3.vcxproj|solutionrelative:lab.6.3\\lab.6.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest6.3.cpp",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Student\\lab.6.3\\UnitTest6.3\\UnitTest6.3.cpp",
+              "RelativeDocumentMoniker": "UnitTest6.3\\UnitTest6.3.cpp",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Student\\lab.6.3\\UnitTest6.3\\UnitTest6.3.cpp",
+              "RelativeToolTip": "UnitTest6.3\\UnitTest6.3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-27T12:19:56.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab.6.3.cpp",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\Student\\lab.6.3\\lab.6.3\\lab.6.3.cpp",
+              "RelativeDocumentMoniker": "lab.6.3\\lab.6.3.cpp",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\Student\\lab.6.3\\lab.6.3\\lab.6.3.cpp",
+              "RelativeToolTip": "lab.6.3\\lab.6.3.cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-27T12:19:29.016Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
